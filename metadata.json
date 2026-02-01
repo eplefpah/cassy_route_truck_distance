@@ -1,0 +1,7 @@
+{
+  "name": "LogiRoute 44T Optimizer",
+  "description": "Calculateur de distances kilométriques réelles pour transport routier 44 tonnes au départ de Loire-sur-Rhône, optimisé par IA pour l'élaboration de tarifs par zones concentriques.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
